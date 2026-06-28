@@ -1,6 +1,7 @@
 <!-- ============================================= -->
 <!--  README de perfil de GitHub · Alonso Dev      -->
-<!--  Reemplaza TU-USUARIO por tu usuario real     -->
+<!--  Usuario GitHub: alonso-manuel (configurado)  -->
+<!--  Pendiente: reemplazar TU-USUARIO en LinkedIn  -->
 <!-- ============================================= -->
 
 <div align="center">
@@ -12,7 +13,7 @@
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alonsodelacruz109@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/51931709684)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-USUARIO)
-![Profile views](https://komarev.com/ghpvc/?username=TU-USUARIO&style=for-the-badge&color=2A2A2A&label=VISITAS)
+![Profile views](https://komarev.com/ghpvc/?username=alonso-manuel&style=for-the-badge&color=2A2A2A&label=VISITAS)
 
 </div>
 
@@ -75,10 +76,10 @@ Soy **Alonso de la Cruz Rodríguez**, desarrollador *full-stack* en Lima (SJL), 
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=TU-USUARIO&show_icons=true&hide_border=true&bg_color=121212&title_color=F5F5F5&text_color=A6A6A6&icon_color=4C9AFF)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TU-USUARIO&layout=compact&hide_border=true&bg_color=121212&title_color=F5F5F5&text_color=A6A6A6)
+![Stats](https://github-readme-stats.vercel.app/api?username=alonso-manuel&show_icons=true&hide_border=true&bg_color=121212&title_color=F5F5F5&text_color=A6A6A6&icon_color=4C9AFF)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=alonso-manuel&layout=compact&hide_border=true&bg_color=121212&title_color=F5F5F5&text_color=A6A6A6)
 
-![Streak](https://streak-stats.demolab.com?user=TU-USUARIO&hide_border=true&background=121212&stroke=2A2A2A&ring=4C9AFF&fire=4C9AFF&currStreakLabel=F5F5F5&sideLabels=A6A6A6&dates=A6A6A6&currStreakNum=F5F5F5&sideNums=F5F5F5)
+![Streak](https://streak-stats.demolab.com?user=alonso-manuel&hide_border=true&background=121212&stroke=2A2A2A&ring=4C9AFF&fire=4C9AFF&currStreakLabel=F5F5F5&sideLabels=A6A6A6&dates=A6A6A6&currStreakNum=F5F5F5&sideNums=F5F5F5)
 
 </div>
 
