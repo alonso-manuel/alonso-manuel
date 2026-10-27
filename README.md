@@ -21,7 +21,7 @@
 
 ## 👋 Sobre mí
 
-Soy **Alonso de la Cruz Rodríguez**, desarrollador *full-stack* en Lima (SJL), egresado de **Computación e Informática en CIBERTEC**. Tengo base sólida en **arquitectura MVC, POO y APIs REST**.
+Soy **Alonso de la Cruz Rodríguez**, desarrollador *full-stack* en Lima , egresado de **Computación e Informática en CIBERTEC**. Tengo base sólida en **arquitectura MVC, POO y APIs REST**.
 
 - 🔭 Actualmente desarrollo y mantengo el **ERP de UNIK STORE** (inventario, almacén, reportes) y llevo proyectos de digitalización para negocios.
 - 🧩 Levanto la lógica de negocio en **PHP / Laravel** y construyo interfaces con **JavaScript, Blade, React y Astro**.
